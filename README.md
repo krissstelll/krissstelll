@@ -1,6 +1,6 @@
 # About Me 💗
 
-Hi! I'm Kristel, a Business Informatics student with a background in Computer Science and a passion for technology, programming, and information systems.I'm currently developing my skills in software development, databases, and problem-solving while exploring how technology can improve business processes.I enjoy learning new technologies, building projects, and turning creative ideas into practical solutions.
+Hi! I'm Kristel, a Business Informatics student with a background in Computer Science and a passion for technology, programming,cybersecurity and information systems.I'm currently developing my skills in software development, databases, and problem-solving while exploring how technology can improve business processes.I enjoy learning new technologies, building projects, and turning creative ideas into practical solutions.
 
 
 
@@ -17,7 +17,7 @@ My LinkedIn acc: www.linkedin.com/in/kristel-ajasllari-002384399
 ![C++](https://img.shields.io/badge/C++-FFB6C1?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-FF69B4?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-FFC0CB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-FFB6C1?style=for-the-badge&logo=r&logoColor=white)
+![Exel](https://img.shields.io/badge/R-FFB6C1?style=for-the-badge&logo=r&logoColor=white)
 
 ---
 
